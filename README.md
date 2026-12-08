@@ -1,8 +1,7 @@
 # SciBERT Framework for Claim Typing and Claim–Evidence Verification
 
 Code, annotations and result files accompanying the manuscript
-"Identifying Unsubstantiated Claims: A SciBERT-Based Approach to Claim Typing
-and Claim–Evidence Verification in Scientific Literature".
+"Scientific Claim Typing and Claim–Evidence Verification: An Empirical Evaluation of SciBERT in Scientific Literature".
 
 The repository fine-tunes SciBERT for two tasks:
 1. **Claim typing** (Method / Background / Result), trained on SciCite and evaluated in-domain and on a
@@ -73,8 +72,7 @@ streamlit run app.py
 
 If you use this code or the annotations, please cite:
 
-> Aljaddoaa, A. M., & Almustafa, M. M. (2026). Identifying Unsubstantiated Claims: A SciBERT-Based
-> Approach to Claim Typing and Claim–Evidence Verification in Scientific Literature.
+> Aljaddoaa, A. M., & Almustafa, M. M. (2026). Scientific Claim Typing and Claim–Evidence Verification: An Empirical Evaluation of SciBERT in Scientific Literature.
 
 Please also cite the underlying datasets where relevant: Cohan et al. (2019) for SciCite and
 Wadden et al. (2020) for SciFact.
